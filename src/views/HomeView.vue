@@ -16,8 +16,11 @@
                 <RouterLink to="/tienda" class="btn primary">
                     Explorar tienda
                 </RouterLink>
-                <RouterLink to="/servicios" class = "btn secundary">
+                <RouterLink to="/servicios" class = "btn primary">
                     Solicitar Proyecto
+                </RouterLink>
+                <RouterLink to="/gadgets" class = "btn primary">
+                    Ver Gadgets
                 </RouterLink>
             </div>
         </section>

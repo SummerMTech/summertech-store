@@ -4,12 +4,13 @@
     <header class="navbar">
 
       <RouterLink to="/" class="logo">
-        SummerTech
+        E-STORE
       </RouterLink>
 
       <nav>
         <RouterLink to="/">Inicio</RouterLink>
         <RouterLink to="/tienda">Tienda</RouterLink>
+        <RouterLink to="/gadgets">Gadgets</RouterLink>
         <RouterLink to="/proyectos">Proyectos</RouterLink>
         <RouterLink to="/servicios">Servicios</RouterLink>
       </nav>
@@ -23,7 +24,7 @@
     <RouterView />
 
     <footer class="footer">
-      <strong>SummerTech</strong>
+      <strong>E-STORE</strong>
 
       <p>
         Electrónica • IoT • Software • IA

@@ -7,6 +7,8 @@ import ServicesView from '../views/ServicesView.vue'
 import CartView from '../views/CartView.vue'
 import CheckoutView from '../views/CheckoutView.vue'
 import ProductView from '../views/ProductView.vue'
+import GadgetsView from '../views/GadgetsView.vue'
+
 
 const router = createRouter({
   history: createWebHistory(),
@@ -39,8 +41,7 @@ const router = createRouter({
     {
       path: '/carrito',
       name: 'cart',
-      component: CartView
-    },
+      component: () => import('../views/CartView.vue')    },
 
     {
       path: '/checkout',
@@ -52,6 +53,11 @@ const router = createRouter({
       path: '/producto/:id',
       name: 'product',
       component: ProductView
+    },
+    {
+      path: '/gadgets',
+      name: 'gadgets',
+      component: GadgetsView  
     }
   ]
 })
